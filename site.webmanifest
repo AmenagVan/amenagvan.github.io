@@ -1,0 +1,23 @@
+{
+  "name": "Aménag'Van",
+  "short_name": "Aménag'Van",
+  "description": "Aménagement & réparation de vans à Mauléon (79)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#24382c",
+  "theme_color": "#24382c",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable — Aménag'Van</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#24382c">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{ --foret:#24382c; --soleil:#e07a3f; --sable:#f2e8d5; --mousse:#7d9471; }
+    *{ box-sizing:border-box; }
+    body{
+      margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+      background:var(--foret); color:var(--sable);
+      font-family:"Barlow", system-ui, sans-serif; text-align:center; padding:2rem;
+    }
+    .box{ max-width:520px; }
+    img{ width:110px; height:110px; }
+    .code{ font-family:"Barlow Condensed", sans-serif; font-weight:800; font-size:5rem; line-height:1; color:var(--soleil); margin:1rem 0 .3rem; }
+    h1{ font-family:"Barlow Condensed", sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.04em; font-size:2rem; margin:0 0 .8rem; }
+    p{ color:var(--mousse); font-size:1.05rem; line-height:1.6; margin:0 0 1.8rem; }
+    .btns{ display:flex; gap:.8rem; flex-wrap:wrap; justify-content:center; }
+    a.btn{
+      display:inline-block; text-decoration:none; font-weight:600;
+      padding:.85rem 1.6rem; border-radius:999px;
+    }
+    .btn--soleil{ background:var(--soleil); color:var(--foret); }
+    .btn--ligne{ border:1.5px solid var(--mousse); color:var(--sable); }
+    a.btn:hover{ opacity:.9; }
+  </style>
+</head>
+<body>
+  <main class="box">
+    <img src="/assets/logo.svg" alt="Aménag'Van">
+    <div class="code">404</div>
+    <h1>Page introuvable</h1>
+    <p>Cette page n'existe pas ou a été déplacée. Pas de panique, on vous ramène sur la route.</p>
+    <div class="btns">
+      <a class="btn btn--soleil" href="/">Retour à l'accueil</a>
+      <a class="btn btn--ligne" href="/configurateur.html">Configurer mon van</a>
+    </div>
+  </main>
+</body>
+</html>
