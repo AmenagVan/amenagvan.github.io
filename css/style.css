@@ -296,3 +296,6 @@ fieldset { grid-column: 1 / -1; border: 0; padding: 0; margin: 0; }
   .galerie figure:first-child { grid-column: auto; grid-row: auto; aspect-ratio: 4/3; }
   .atouts ul { grid-template-columns: 1fr; }
 }
+
+/* Correctif : rendre l'attribut hidden réellement effectif (ex. ligne RDV tant qu'aucun agenda n'est branché) */
+[hidden] { display: none !important; }
